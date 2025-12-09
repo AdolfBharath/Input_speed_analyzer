@@ -99,8 +99,8 @@ A privacy-first, consent-based input monitoring application designed for typing 
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/ethical-input-analytics.git
-cd ethical-input-analytics
+git clone https://github.com/AdolfBharath/Input_speed_analyzer.git
+cd Input_speed_analyzer
 
 # Create virtual environment
 python -m venv venv
@@ -404,7 +404,7 @@ This project is designed for transparency and auditability. We welcome:
 - Documentation enhancements
 - Test coverage expansion
 
-Please review [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](docs/SECURITY.md).
+Please review the code and submit pull requests for improvements.
 
 ## License
 
@@ -414,10 +414,7 @@ This tool is provided as-is for educational and research purposes. Users are res
 
 ## Support & Resources
 
-- 📖 [Architecture Documentation](docs/ARCHITECTURE.md)
-- 🔒 [Security & Privacy Guide](docs/SECURITY.md)
-- ⚖️ [Ethical Use Guidelines](docs/ETHICAL_GUIDELINES.md)
-- 🧪 [Testing & Validation](docs/TESTING.md)
+For more information about the project, see the other documentation files in the repository.
 
 ## Disclaimer
 
